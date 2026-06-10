@@ -48,16 +48,19 @@ Deployed on **Vercel**.
 ## 🧩 Folder Structure
 
 app/
-┣ api/
-┃ ┣ auth/[...nextauth]/route.ts # Google OAuth via NextAuth
-┃ ┣ posts/
-┃ ┃ ┣ [postId]/replies/route.ts # Reply CRUD API
-┃ ┃ ┣ [postId]/upvotes/route.ts # Upvote API
-┃ ┃ ┗ route.ts # Post CRUD API
-┣ lib/db.ts # Prisma Client setup
-┣ posts/page.tsx # Frontend for posts + replies
-┗ globals.css # Tailwind CSS styles
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+├── api/
+│   ├── auth/
+│   │   └── [...nextauth]/
+│   │       └── route.ts          # Google OAuth via NextAuth
+│   └── posts/
+│       ├── [postId]/
+│       │   ├── replies/
+│       │   │   └── route.ts      # Reply CRUD API
+│       │   └── upvotes/
+│       │       └── route.ts      # Upvote API
+│       └── route.ts              # Post CRUD API
+├── lib/
+│   └── db.ts                     # Prisma Client setup
+├── posts/
+│   └── page.tsx                  # Frontend for posts & replies
+└── globals.css                   # Tailwind CSS styles
